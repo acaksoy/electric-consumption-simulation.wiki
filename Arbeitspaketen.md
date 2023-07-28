@@ -18,4 +18,8 @@ AP-9. Anzeigen den Log-Datein von der Simulation
 
 AP-10. Anzeigen der Simulation-Ereignisse als Graph und Tabelle 
 
+**Ganttdiagramm**
+
+![GanttDiagramm](https://github.com/acaksoy/electric-consumption-simulation/assets/66333074/b66d704b-3e4d-4686-b3bd-ea785e3f6ae1)
+
 
